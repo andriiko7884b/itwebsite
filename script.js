@@ -54,8 +54,7 @@
 
   /* rotating word */
   var rot=$('rot');
-  if(rot&&!reduce){var W=['інформатику','програмування','логіку','цифрову грамотність'],wi=0;
-    setInterval(function(){rot.classList.add('out');setTimeout(function(){wi=(wi+1)%W.length;rot.textContent=W[wi];rot.classList.remove('out')},260)},2600)}
+  if(rot&&!reduce){var ws=rot.children,wi=0;setInterval(function(){ws[wi].classList.remove('on');wi=(wi+1)%ws.length;ws[wi].classList.add('on')},2600)}
 
   /* photo tilt */
   var av=document.querySelector('.hero .avatar');
